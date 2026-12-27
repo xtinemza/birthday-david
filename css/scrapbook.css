@@ -669,6 +669,33 @@ h2.section-title em { font-style: italic; color: var(--denim-mid); }
   text-align: center;
 }
 
+/* ---------- Just us ---------- */
+.together {
+  background: linear-gradient(180deg, transparent, rgba(232, 181, 71, 0.08), transparent);
+}
+.together-grid {
+  display: grid;
+  gap: 28px 22px;
+  align-items: end;
+}
+.together-card {
+  padding: 10px 10px 36px;
+}
+.together-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.together-card.landscape img {
+  aspect-ratio: 4 / 3;
+  object-position: 50% 68%;
+}
+.together-card.portrait img {
+  aspect-ratio: 3 / 4;
+  object-position: 50% 46%;
+}
+.together-card .caption { font-size: 1.15rem; }
+
 /* ---------- Memories ---------- */
 .memory-wall {
   display: grid;
@@ -697,7 +724,12 @@ h2.section-title em { font-style: italic; color: var(--denim-mid); }
   aspect-ratio: 1/1;
   object-fit: cover;
 }
+.memory.wide { grid-column: span 2; }
 .memory.wide img { aspect-ratio: 4/3; }
+.memory img.face-selfie { object-position: 56% 74%; }
+.memory.wide img.face-selfie { object-position: 50% 62%; }
+.memory.portrait-keep img,
+.memory img.face-sunset { aspect-ratio: 3 / 4; object-position: 50% 46%; }
 .memory .caption {
   position: absolute;
   left: 8px;
@@ -916,7 +948,10 @@ h2.section-title em { font-style: italic; color: var(--denim-mid); }
   .map-layout { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
   .map-board { position: sticky; top: 24px; }
   .hof-grid { grid-template-columns: repeat(3, 1fr); }
+  .together-grid { grid-template-columns: 1.2fr 0.8fr; align-items: center; }
+  .together-card.portrait { margin-top: 28px; }
   .memory-wall { grid-template-columns: repeat(4, 1fr); }
+  .memory.wide { grid-column: span 2; }
   .memory.featured { grid-column: span 2; grid-row: span 2; }
   .memory.featured img { aspect-ratio: 1/1; height: 100%; }
   .chapter-card { grid-template-columns: 132px 1fr; }
@@ -934,6 +969,7 @@ h2.section-title em { font-style: italic; color: var(--denim-mid); }
   .hero .sub { margin-top: 18px; font-size: 0.95rem; }
   .chapter-card { grid-template-columns: 96px 1fr; }
   .chapter-card img { width: 96px; height: 124px; }
+  .together { padding-bottom: 120px; }
   .player { left: 12px; right: 12px; bottom: 12px; }
   .player-title { font-size: 0.84rem; }
 }

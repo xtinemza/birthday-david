@@ -21,7 +21,9 @@
     { src: "memories/mem-09.jpg", alt: "David and Christine standing together on a sandy beach at sunset, with calm water and a boat behind them.", caption: "sunset shore" },
     { src: "memories/mem-10.jpg", alt: "David sitting on the sand helping a child in a yellow life vest play with beach toys by the water.", caption: "low tide play" },
     { src: "memories/mem-11.jpg", alt: "David and Christine swimming in a green pool in front of a tall waterfall, with a person climbing the rocks beside the falls.", caption: "waterfall swim" },
-    { src: "memories/mem-12.jpg", alt: "David leaning on a rustic wooden railing surrounded by thick tropical trees and leaves.", caption: "among the trees" }
+    { src: "memories/mem-12.jpg", alt: "David leaning on a rustic wooden railing surrounded by thick tropical trees and leaves.", caption: "among the trees" },
+    { src: "memories/mem-13.jpg", alt: "Christine and David smiling in a selfie beside the sea and a pool, framed by tropical leaves.", caption: "by the water" },
+    { src: "memories/mem-14.jpg", alt: "Christine and David in a pool under a pink sunset sky, with trees and the sea behind them.", caption: "sunset swim" }
   ];
 
   function setPlaying(on) {
