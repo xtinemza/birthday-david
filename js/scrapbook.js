@@ -50,6 +50,7 @@
   function revealPage({ withSound }) {
     const finish = () => {
       gate.classList.add("is-open");
+      document.querySelector(".hero").classList.add("is-open");
       document.documentElement.classList.remove("locked");
       player.classList.add("is-ready");
       envelope.setAttribute("aria-expanded", "true");
