@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, David</title>
+  <meta name="description" content="A small celebration for David — a scrapbook of letters, island places, photographs, and Moondance." />
+  <meta name="theme-color" content="#1B2F4D" />
+  <link rel="canonical" href="https://xtinemza.github.io/birthday-david/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Happy Birthday, David" />
+  <meta property="og:description" content="A small celebration for David — letters, island places, photographs, and a song." />
+  <meta property="og:url" content="https://xtinemza.github.io/birthday-david/" />
+  <meta property="og:image" content="https://xtinemza.github.io/birthday-david/img/og.jpg" />
+  <meta property="og:image:alt" content="Turquoise island water, two boats, green shoreline, and mountains under a bright sky." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Happy Birthday, David" />
+  <meta name="twitter:description" content="A small celebration for David — letters, island places, photographs, and a song." />
+  <meta name="twitter:image" content="https://xtinemza.github.io/birthday-david/img/og.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/scrapbook.css" />
+  <link rel="preload" as="image" href="img/hero-poster.jpg" />
+</head>
+<body>
+  <a class="skip-link" href="#letter">Skip to the letter</a>
+
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-inner">
+      <p class="gate-kicker">a taped little parcel</p>
+      <h1 id="gateTitle">For David</h1>
+      <button class="envelope" id="openEnvelope" type="button" aria-expanded="false" aria-label="Open the birthday scrapbook and start the song">
+        <span class="env-tape left" aria-hidden="true"></span>
+        <span class="env-tape right" aria-hidden="true"></span>
+        <span class="env-back" aria-hidden="true"></span>
+        <span class="env-letter" aria-hidden="true">
+          <img src="img/story-01.jpg" alt="" />
+        </span>
+        <span class="env-flap" aria-hidden="true"></span>
+        <span class="env-front" aria-hidden="true"></span>
+        <span class="env-seal" aria-hidden="true">D</span>
+        <span class="env-address">David</span>
+      </button>
+      <p class="gate-hint">tap the seal to open</p>
+      <button class="gate-silent" id="openSilent" type="button">Open without sound</button>
+    </div>
+  </div>
+
+  <div class="wrap" id="top">
+    <header class="hero">
+      <div class="hero-bg" role="img" aria-label="Turquoise island water with two boats, a green shoreline, and mountains under a bright sky."></div>
+      <div class="hero-copy">
+        <p class="eyebrow">a small celebration</p>
+        <h2>
+          <em>happy</em> birthday,
+          <span class="name">David</span>
+        </h2>
+        <p class="sub">A quiet collection of moments, photographs, and words — gathered here for a person who deserves every good thing.</p>
+      </div>
+      <div class="scroll-cue">scroll ↓</div>
+    </header>
+
+    <section class="letter-section" id="letter">
+      <div class="container">
+        <span class="section-label">A letter</span>
+        <h2 class="section-title">A few <em>honest</em> words for you.</h2>
+        <article class="stationery reveal">
+          <p>Happy Birthday to the smartest, sharpest person I know. Every single day, I find myself admiring your mind and the effortless way you continue to teach me new things. But what I love most is that beneath that brilliant intellect is someone so wonderfully genuine. You have this amazing ability to be both endlessly capable and completely cool, bringing a relaxed, grounding energy into everything you do.</p>
+          <p>Beyond everything you know, I love how funny you are and how you always try your best to make me laugh. You make my life so much easier, especially in the way you step up to help carry the mental load so I never feel like I have to handle it alone.</p>
+          <p>I hope this year is generous to you. I hope it brings the good versions of everything you've been waiting on. And I hope, somewhere in the middle of it, you remember I am here cheering for you. You are my absolute greatest support, and my biggest hope is that I can always be there for you as much as you are here for me. Have the happiest of birthdays.</p>
+          <p class="signoff">— with care, always</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="together" id="together">
+      <div class="container">
+        <span class="section-label">Just us</span>
+        <h2 class="section-title">Two photos, <em>kept close</em>.</h2>
+        <div class="together-grid">
+          <button class="memory together-card landscape reveal" type="button" data-memory="12" style="--tilt:-1.8deg" aria-label="Open photo: Christine and David smiling beside the sea and a pool">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-13.jpg" alt="Christine and David smiling in a selfie beside the sea and a pool, framed by tropical leaves." width="1600" height="1200" />
+            <span class="caption">by the water</span>
+          </button>
+          <button class="memory together-card portrait reveal" type="button" data-memory="13" style="--tilt:1.5deg" aria-label="Open photo: Christine and David in a pool under a pink sunset sky">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-14.jpg" alt="Christine and David in a pool under a pink sunset sky, with trees and the sea behind them." width="1200" height="1600" />
+            <span class="caption">sunset swim</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" id="places">
+      <div class="container">
+        <span class="section-label">Our places</span>
+        <h2 class="section-title">The chapters, <em>so far</em>.</h2>
+        <div class="map-layout">
+          <div class="map-board reveal">
+            <svg class="island-map" viewBox="0 0 640 420" role="img" aria-labelledby="mapTitle mapDesc">
+              <title id="mapTitle">Illustrated travel journal of our places</title>
+              <desc id="mapDesc">A stitched gold route connecting four chapters: Meeting in Panglao, Bohol; Exploration; Bantayan; and Doing Life.</desc>
+              <rect width="640" height="420" fill="#cfe0ea" />
+              <path d="M0 250 C80 230, 140 270, 210 248 C280 226, 330 268, 400 250 C470 232, 540 262, 640 240 L640 420 L0 420 Z" fill="#9ec3b0" opacity="0.55" />
+              <ellipse cx="168" cy="292" rx="92" ry="48" fill="#e7d3a1" />
+              <ellipse cx="168" cy="286" rx="78" ry="36" fill="#d7c08a" />
+              <ellipse cx="318" cy="168" rx="70" ry="40" fill="#e4d09a" />
+              <ellipse cx="318" cy="162" rx="56" ry="28" fill="#d2bb82" />
+              <ellipse cx="468" cy="248" rx="86" ry="46" fill="#e8d5a4" />
+              <ellipse cx="468" cy="242" rx="70" ry="32" fill="#d4be86" />
+              <ellipse cx="392" cy="332" rx="54" ry="28" fill="#e6d19c" />
+              <path d="M86 118 C140 92, 188 128, 176 168" fill="none" stroke="#7ea08c" stroke-width="10" stroke-linecap="round" opacity="0.5" />
+              <path class="route-line" d="M168 286 C220 250, 250 190, 318 162 C370 140, 420 190, 468 242 C500 276, 450 320, 392 332" />
+              <path id="routeDraw" class="route-draw" d="M168 286 C220 250, 250 190, 318 162 C370 140, 420 190, 468 242 C500 276, 450 320, 392 332" />
+              <g class="map-pin is-active" data-stop="0" tabindex="0" role="button" aria-label="Open chapter: Meeting, Panglao, Bohol">
+                <circle class="pin-hit" cx="168" cy="286" r="28" />
+                <circle class="pin-pulse" cx="168" cy="286" r="10" />
+                <circle class="pin-dot" cx="168" cy="286" r="9" />
+                <text x="168" y="318" text-anchor="middle">Panglao</text>
+              </g>
+              <g class="map-pin" data-stop="1" tabindex="0" role="button" aria-label="Open chapter: Exploration, adventures">
+                <circle class="pin-hit" cx="318" cy="162" r="28" />
+                <circle class="pin-pulse" cx="318" cy="162" r="10" />
+                <circle class="pin-dot" cx="318" cy="162" r="9" />
+                <text x="318" y="132" text-anchor="middle">Adventures</text>
+              </g>
+              <g class="map-pin" data-stop="2" tabindex="0" role="button" aria-label="Open chapter: Bantayan, home island">
+                <circle class="pin-hit" cx="468" cy="242" r="28" />
+                <circle class="pin-pulse" cx="468" cy="242" r="10" />
+                <circle class="pin-dot" cx="468" cy="242" r="9" />
+                <text x="468" y="278" text-anchor="middle">Bantayan</text>
+              </g>
+              <g class="map-pin" data-stop="3" tabindex="0" role="button" aria-label="Open chapter: Doing Life, right now">
+                <circle class="pin-hit" cx="392" cy="332" r="28" />
+                <circle class="pin-pulse" cx="392" cy="332" r="10" />
+                <circle class="pin-dot" cx="392" cy="332" r="9" />
+                <text x="392" y="368" text-anchor="middle">Right now</text>
+              </g>
+            </svg>
+          </div>
+          <div class="chapter-stack">
+            <button class="chapter-card reveal is-active" type="button" data-stop="0">
+              <img src="img/story-01.jpg" alt="David and Christine smiling together in a close evening portrait." width="1200" height="1600" />
+              <span>
+                <span class="stamp">Panglao, Bohol</span>
+                <span class="kicker">MEETING</span>
+                <h3>Where it began</h3>
+                <p>Panglao, Bohol</p>
+              </span>
+            </button>
+            <button class="chapter-card reveal" type="button" data-stop="1">
+              <img src="img/story-02.jpg" alt="Christine and David smiling in front of a tall waterfall and turquoise pool." width="1200" height="1600" />
+              <span>
+                <span class="stamp">out exploring</span>
+                <span class="kicker">EXPLORATION</span>
+                <h3>Going on Adventures With You</h3>
+                <p>Snorkeling. Falls. Roadtrips. And everything in between.</p>
+              </span>
+            </button>
+            <button class="chapter-card reveal" type="button" data-stop="2">
+              <img src="img/story-03.jpg" alt="David and Christine on a beach at dusk, with boats on the water behind them." width="1200" height="1600" />
+              <span>
+                <span class="stamp">Home Island</span>
+                <span class="kicker">BANTAYAN</span>
+                <h3>A new horizon</h3>
+                <p>Home Island. Base.</p>
+              </span>
+            </button>
+            <button class="chapter-card reveal" type="button" data-stop="3">
+              <img src="img/story-04.jpg" alt="David and Christine standing together on a bamboo raft under a thatched roof." width="1200" height="1600" />
+              <span>
+                <span class="stamp">right now</span>
+                <span class="kicker">DOING LIFE</span>
+                <h3>Right now</h3>
+                <p>Who knows where life takes us — but right now, I'm glad I'm not doing it alone.</p>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fame">
+      <div class="container">
+        <span class="section-label">Hall of fame</span>
+        <h2 class="section-title">Greatest hits, <em>curated</em>.</h2>
+        <div class="hof-grid">
+          <figure class="polaroid reveal" style="--tilt:-2.4deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="img/hof-01.jpg" alt="David holding a small tabby kitten named Catsie under a thatched roof." width="1200" height="1600" />
+            <h3>You and Catsie</h3>
+          </figure>
+          <figure class="postcard reveal" style="--tilt:1.8deg">
+            <span class="tape" aria-hidden="true"></span>
+            <span class="postmark" aria-hidden="true">table<br>two</span>
+            <img src="img/hof-02.jpg" alt="David leaning over a blue Brunswick pool table to take a shot." width="1200" height="1600" />
+            <h3>You and Pool</h3>
+          </figure>
+          <figure class="polaroid reveal" style="--tilt:-1.2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="img/hof-03.jpg" alt="David standing on a rock in front of a tall waterfall and turquoise pool." width="1200" height="1600" />
+            <h3>You and Falls</h3>
+          </figure>
+          <figure class="polaroid reveal" style="--tilt:2.1deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="img/hof-04.jpg" alt="David resting in a hammock with his eyes closed, wearing a blue Pilipinas basketball jersey." width="1200" height="1600" />
+            <h3>You and Hammock</h3>
+          </figure>
+          <figure class="postcard reveal" style="--tilt:-1.7deg">
+            <span class="tape" aria-hidden="true"></span>
+            <span class="postmark" aria-hidden="true">island<br>sunset</span>
+            <img src="img/hof-05.jpg" alt="David standing by the water watching an orange sunset over the sea and distant mountains." width="1200" height="1600" />
+            <h3>You and Sunsets</h3>
+          </figure>
+          <figure class="polaroid reveal" style="--tilt:1.4deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="img/hof-06.jpg" alt="David sitting beside a blue mesh enclosure with a large white duck, the Big Banana." width="1200" height="1600" />
+            <h3>You and Big Banana</h3>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="memories">
+      <div class="container">
+        <span class="section-label">The collection</span>
+        <h2 class="section-title">Every <em>memory</em>, on one wall.</h2>
+        <div class="memory-wall">
+          <button class="memory reveal" type="button" data-memory="0" style="--tilt:-2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-01.jpg" alt="David drinking from a blue tumbler beside turquoise water, green mountains, and a bright cloudy sky." loading="lazy" width="1600" height="1200" />
+            <span class="caption">blue sky, cold drink</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="1" style="--tilt:1.6deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-02.jpg" alt="David and Christine in a jungle pool beneath a small waterfall, with water spilling over dark rocks." loading="lazy" width="1200" height="1600" />
+            <span class="caption">under the falls</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="2" style="--tilt:-1.1deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-03.jpg" alt="David sitting on a riverside rock while children play nearby in a shaded forest stream." loading="lazy" width="1200" height="1600" />
+            <span class="caption">river rocks</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="3" style="--tilt:2.2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-04.jpg" alt="David smiling in sunglasses and a white Camotes Island shirt in front of a pastel pagoda." loading="lazy" width="1200" height="1600" />
+            <span class="caption">Camotes Island</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="4" style="--tilt:-1.8deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-05.jpg" alt="David posing with peace signs in front of a large historical battle mural inside a gallery." loading="lazy" width="1600" height="1200" />
+            <span class="caption">gallery day</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="5" style="--tilt:1.3deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-06.jpg" alt="David and Christine at a restaurant table with friends, plates of food, and a vintage airplane hanging from the ceiling." loading="lazy" width="1200" height="1600" />
+            <span class="caption">dinner with friends</span>
+          </button>
+          <button class="memory featured reveal" type="button" data-memory="6" style="--tilt:-0.6deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-07.jpg" alt="David and Christine smiling with friends around a restaurant table filled with pasta, drinks, and shared plates." loading="lazy" width="1200" height="1600" />
+            <span class="caption">the long table</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="7" style="--tilt:1.9deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-08.jpg" alt="David walking away down a path through a dense grove of tall green bamboo." loading="lazy" width="1200" height="1600" />
+            <span class="caption">bamboo path</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="8" style="--tilt:-2.1deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-09.jpg" alt="David and Christine standing together on a sandy beach at sunset, with calm water and a boat behind them." loading="lazy" width="1200" height="1600" />
+            <span class="caption">sunset shore</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="9" style="--tilt:1.1deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-10.jpg" alt="David sitting on the sand helping a child in a yellow life vest play with beach toys by the water." loading="lazy" width="1200" height="1600" />
+            <span class="caption">low tide play</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="10" style="--tilt:-1.4deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-11.jpg" alt="David and Christine swimming in a green pool in front of a tall waterfall, with a person climbing the rocks beside the falls." loading="lazy" width="1200" height="1600" />
+            <span class="caption">waterfall swim</span>
+          </button>
+          <button class="memory reveal" type="button" data-memory="11" style="--tilt:2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="memories/mem-12.jpg" alt="David leaning on a rustic wooden railing surrounded by thick tropical trees and leaves." loading="lazy" width="1200" height="1600" />
+            <span class="caption">among the trees</span>
+          </button>
+          <button class="memory wide reveal" type="button" data-memory="12" style="--tilt:-1.2deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img class="face-selfie" src="memories/mem-13.jpg" alt="Christine and David smiling in a selfie beside the sea and a pool, framed by tropical leaves." loading="lazy" width="1600" height="1200" />
+            <span class="caption">by the water</span>
+          </button>
+          <button class="memory portrait-keep reveal" type="button" data-memory="13" style="--tilt:1.7deg">
+            <span class="tape" aria-hidden="true"></span>
+            <img class="face-sunset" src="memories/mem-14.jpg" alt="Christine and David in a pool under a pink sunset sky, with trees and the sea behind them." loading="lazy" width="1200" height="1600" />
+            <span class="caption">sunset swim</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="farewell" id="finale">
+      <p class="small">— a final note —</p>
+      <div class="cake">
+        <div class="candles">
+          <button class="candle" type="button" aria-label="Blow out candle 1" aria-pressed="false"><span class="flame" aria-hidden="true"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle 2" aria-pressed="false"><span class="flame" aria-hidden="true"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle 3" aria-pressed="false"><span class="flame" aria-hidden="true"></span></button>
+        </div>
+        <div class="cake-body" aria-hidden="true"></div>
+        <div class="cake-plate" aria-hidden="true"></div>
+      </div>
+      <p class="wish-line" id="wishLine">Tap the candles to make a wish.</p>
+      <h2>Happy birthday, <em>David</em>.</h2>
+      <p class="signature">Made with care · enjoy every minute of it</p>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Memory photo viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo viewer">✕</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Previous photo">‹</button>
+    <img id="lightboxImg" alt="" />
+    <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <audio id="bgAudio" loop preload="auto" src="audio/moondance.mp3"></audio>
+  <div class="player" id="player">
+    <button class="player-btn" id="playBtn" type="button" aria-label="Play music">
+      <svg id="iconPlay" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="iconPause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+    </button>
+    <div>
+      <span class="player-label">Now playing</span>
+      <span class="player-title">Moondance — Van Morrison</span>
+    </div>
+  </div>
+
+  <noscript>
+    <style>
+      .gate { display: none !important; }
+      .player { transform: none; opacity: 1; }
+      .reveal { opacity: 1; transform: none; }
+    </style>
+  </noscript>
+  <script src="js/scrapbook.js"></script>
+</body>
+</html>
